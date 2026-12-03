@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dream Homes Real Estate</title>
+
+    <!-- Link the CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <h2>Bob's Affordable Housing</h2>
+
+            <button id="menuBtn">Menu</button>
+
+            <div id="navLinks">
+                <a href="#Home">Home</a>
+                <a href="#Listings">Listings</a>
+                <a href="#About">About</a>
+                <a href="#Contact">Contact</a>
+            </div>
+
+            <a href="#Contact" class="navButton">Get in Touch</a>
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="Home">
+
+        <div class="heroText">
+            <h1>Find Your perfect Home</h1>
+
+            <p>
+                Discover beautiful and affordable houses in Accra.
+                We help you find a home that matches your needs
+                and your budget.
+            </p>
+
+            <a href="#Listings" class="mainButton">Browse Listings</a>
+
+            <a href="#Listings" class="greenButton">Book a viewing</a>
+        </div>
+
+        <div class="heroImage">
+            <img src="hero.png" alt="Modern luxury house">
+        </div>
+
+    </section>
+
+
+    <!-- Search Section -->
+    <section class="searchSection">
+
+        <form id="searchForm">
+
+            <div>
+                <label for="location">Location</label>
+                <input type="text" id="location" placeholder="Enter location">
+            </div>
+
+            <div>
+                <label for="type">Property Type</label>
+                <select id="type">
+                    <option value="">Any Type</option>
+                    <option value="House">House</option>
+                    <option value="Apartment">Apartment</option>
+                    <option value="Villa">Villa</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="bedrooms">Bedrooms</label>
+                <select id="bedrooms">
+                    <option value="">Any</option>
+                    <option value="1">1 Bedroom</option>
+                    <option value="2">2 Bedrooms</option>
+                    <option value="3">3 Bedrooms</option>
+                    <option value="4">4 Bedrooms</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="maxPrice">Maximum Price</label>
+                <select id="maxPrice">
+                    <option value="">Any Price</option>
+                    <option value="500000">GH₵500,000</option>
+                    <option value="1000000">GH₵1,000,000</option>
+                    <option value="2000000">GH₵2,000,000</option>
+                    <option value="3000000">GH₵3,000,000</option>
+                </select>
+            </div>
+
+            <button type="submit">Search</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Property Listings -->
+    <section class="listings" id="Listings">
+
+        <h2>Available Properties</h2>
+
+        <p>Explore some of our available properties.</p>
+
+
+        <!-- Property Filters -->
+        <div class="filters">
+
+            <button class="filterBtn active" data-filter="All">All</button>
+
+            <button class="filterBtn" data-filter="House">Houses</button>
+
+            <button class="filterBtn" data-filter="Apartment">Apartments</button>
+
+            <button class="filterBtn" data-filter="Villa">Villas</button>
+
+        </div>
+
+
+        <!-- Sort Properties -->
+        <div class="sort">
+
+            <label for="sort">Sort Properties</label>
+
+            <select id="sort">
+                <option value="default">Default</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+            </select>
+
+        </div>
+
+
+        <!-- Property Cards -->
+        <div class="propertyGrid" id="propertyGrid">
+
+
+            <!-- Property 1 -->
+            <div class="propertyCard"
+                 data-type="House"
+                 data-location="East Legon"
+                 data-bedrooms="3"
+                 data-price="850000">
+
+                <div class="propertyImage">
+                    <span>🏠</span>
+
+                    <button class="favorite" aria-label="Favorite property">♡</button>
+                </div>
+
+                <div class="propertyInfo">
+
+                    <p class="price">GH₵850,000</p>
+
+                    <h3>Modern Family House</h3>
+
+                    <p>📍 East Legon, Accra</p>
+
+                    <p>🛏 3 Bedrooms</p>
+
+                    <p>🚿 3 Bathrooms</p>
+
+                    <button class="detailsBtn">View Details</button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Property 2 -->
+            <div class="propertyCard"
+                 data-type="Apartment"
+                 data-location="Spintex"
+                 data-bedrooms="2"
+                 data-price="450000">
+
+                <div class="propertyImage">
+                    <span>🏢</span>
+
+                    <button class="favorite" aria-label="Favorite property">♡</button>
+                </div>
+
+                <div class="propertyInfo">
+
+                    <p class="price">GH₵450,000</p>
+
+                    <h3>Luxury Apartment</h3>
+
+                    <p>📍 Spintex, Accra</p>
+
+                    <p>🛏 2 Bedrooms</p>
+
+                    <p>🚿 2 Bathrooms</p>
+
+                    <button class="detailsBtn">View Details</button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Property 3 -->
+            <div class="propertyCard"
+                 data-type="Villa"
+                 data-location="Cantonments"
+                 data-bedrooms="4"
+                 data-price="2500000">
+
+                <div class="propertyImage">
+                    <span>🏡</span>
+
+                    <button class="favorite" aria-label="Favorite property">♡</button>
+                </div>
+
+                <div class="propertyInfo">
+
+                    <p class="price">GH₵2,500,000</p>
+
+                    <h3>Beautiful Luxury Villa</h3>
+
+                    <p>📍 Cantonments, Accra</p>
+
+                    <p>🛏 4 Bedrooms</p>
+
+                    <p>🚿 4 Bathrooms</p>
+
+                    <button class="detailsBtn">View Details</button>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+        <p id="noResults">No properties found.</p>
+
+        <button id="clearBtn">Clear Filters</button>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about" id="About">
+
+        <h2>About Us</h2>
+
+        <p>
+            Welcome to  Bob's Affordable Housing. We are focused on helping people
+            find comfortable and affordable homes.
+        </p>
+
+        <div class="aboutGrid">
+
+            <div class="aboutCard">
+
+                <h3>Our Mission</h3>
+
+                <p>
+                   Bob's Affordable Housing is dedicated to providing affordable housing solutions for individuals and families in Accra, Ghana. We aim to make homeownership accessible to everyone.
+                </p>
+
+            </div>
+
+
+            <div class="aboutCard">
+
+                <h3>Our Vision</h3>
+
+                <p>
+                 We envision a community where everyone has access to safe, comfortable, and affordable housing. Our goal is to create a positive impact on the lives of our clients by helping them find their dream homes.
+
+            </div>
+
+
+            <div class="aboutCard">
+
+                <h3>Why Choose Us?</h3>
+
+                <p>
+                   We strive to provide exceptional customer service, a wide range of property options, and expert guidance throughout the home buying process. Our team is committed to helping you find the perfect home that fits your needs and budget.
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="contact" id="Contact">
+
+        <div class="contactText">
+
+            <h2>Contact Us</h2>
+
+            <p>
+                Are you looking for a house or do you need more
+                information about our properties? Contact us.
+            </p>
+
+            <p><strong>Location:</strong> Accra, Ghana</p>
+
+            <p><strong>Company Number and Email:</strong> +233 261 111 665  <br>    bobbie.sarfo.kojo@gmail.com</p>
+
+        </div>
+
+
+        <!-- Contact Form -->
+        <form id="contactForm">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Write your message" required></textarea>
+
+            <button type="submit">Send Message</button>
+
+            <p id="successMessage"></p>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>Bob's Affordable Housing</h2>
+
+        <p>Providing affordable housing solutions for everyone.</p>
+
+        <p>All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- Property Details Modal -->
+    <div class="modal" id="propertyModal">
+
+        <div class="modalContent">
+
+            <button id="closeModal">Close</button>
+
+            <div id="propertyDetails"></div>
+
+        </div>
+
+    </div>
+
+
+
+</body>
+
+</html>

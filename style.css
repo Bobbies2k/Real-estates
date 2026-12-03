@@ -1,0 +1,569 @@
+/* General styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --green: #17634e;
+    --light: #f5f1e7;
+    --white: #ffffff;
+    --orange: #f4a340;
+    --dark: #222222;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--light);
+    color: var(--dark);
+}
+
+
+/* Navigation */
+
+header {
+    background-color: white;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: var(--green);
+}
+
+#navLinks {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+}
+
+nav a:hover {
+    color: var(--green);
+}
+
+.navButton {
+    background-color: var(--green);
+    color: white;
+    padding: 12px 18px;
+    border-radius: 5px;
+}
+
+#menuBtn {
+    display: none;
+}
+
+
+/* Hero section */
+
+.hero {
+    background-color: var(--green);
+    color: white;
+    padding: 70px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.heroText {
+    max-width: 500px;
+}
+
+.heroText h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.heroText p {
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+
+/* Orange View Listings button */
+
+.mainButton {
+    display: inline-block;
+    background-color: var(--orange);
+    color: black;
+    padding: 13px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.mainButton:hover {
+    background-color: #e9952c;
+}
+
+
+/* Green View Listings button */
+
+.greenButton {
+    display: inline-block;
+    background-color: white;
+    color: var(--green);
+    padding: 13px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.greenButton:hover {
+    background-color: #eeeeee;
+}
+
+
+/* Hero image */
+
+.heroImage {
+    background-color: #b5d9e8;
+    width: 350px;
+    height: 220px;
+    border-radius: 15px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.heroImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* Search form */
+
+.searchSection {
+    background-color: white;
+    padding: 25px;
+    margin: -25px auto 40px;
+    width: 85%;
+    border-radius: 10px;
+    position: relative;
+    box-shadow: 0 5px 15px #cccccc;
+}
+
+#searchForm {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    align-items: end;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+}
+
+#searchForm button,
+.contact button {
+    background-color: var(--green);
+    color: white;
+    padding: 13px;
+    border-radius: 5px;
+}
+
+#searchForm button:hover,
+.contact button:hover {
+    background-color: #104c3b;
+}
+
+
+/* Listings */
+
+.listings {
+    padding: 30px 8%;
+}
+
+.listings h2,
+.about h2,
+.contact h2 {
+    margin-bottom: 15px;
+    color: var(--green);
+}
+
+.filters {
+    margin: 25px 0;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.filterBtn {
+    background-color: white;
+    padding: 10px 18px;
+    border-radius: 20px;
+}
+
+.filterBtn.active {
+    background-color: var(--green);
+    color: white;
+}
+
+.sort {
+    margin-bottom: 20px;
+    max-width: 220px;
+}
+
+.sort select {
+    margin-top: 5px;
+}
+
+
+/* Property cards */
+
+.propertyGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.propertyCard {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px #dddddd;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.propertyCard:hover {
+    transform: translateY(-5px);
+}
+
+.propertyImage {
+    height: 180px;
+    background-color: #b5d9e8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 75px;
+    position: relative;
+}
+
+.propertyImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.propertyInfo {
+    padding: 15px;
+}
+
+.propertyInfo h3 {
+    margin: 10px 0;
+}
+
+.price {
+    color: var(--green);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.propertyInfo p {
+    margin: 8px 0;
+}
+
+.propertyInfo button {
+    background-color: transparent;
+    font-size: 22px;
+}
+
+.propertyInfo .detailsBtn {
+    font-size: 14px;
+    background-color: var(--green);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.favorite {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: white;
+    border-radius: 50%;
+    padding: 5px;
+}
+
+#clearBtn {
+    background-color: var(--orange);
+    padding: 12px 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+#noResults {
+    display: none;
+    margin-top: 20px;
+}
+
+
+/* About section */
+
+.about {
+    padding: 50px 8%;
+}
+
+.aboutGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.aboutCard {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.aboutCard h3 {
+    margin-bottom: 15px;
+    color: var(--green);
+}
+
+
+/* Contact section */
+
+.contact {
+    padding: 60px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contactText p {
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+.contact form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.contact input,
+.contact textarea {
+    margin-bottom: 15px;
+}
+
+.contact textarea {
+    height: 100px;
+}
+
+.contact small {
+    color: red;
+    display: block;
+    margin-top: -10px;
+    margin-bottom: 10px;
+}
+
+#successMessage {
+    color: green;
+    margin-top: 15px;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #123e32;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+footer p {
+    margin-top: 10px;
+}
+
+
+/* Details window */
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    z-index: 1000;
+}
+
+.modalContent {
+    background-color: white;
+    padding: 25px;
+    width: 600px;
+    max-width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 10px;
+}
+
+#closeModal {
+    float: right;
+    background-color: red;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+#propertyDetails {
+    margin-top: 35px;
+}
+
+#propertyDetails img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+#propertyDetails h2,
+#propertyDetails p {
+    margin: 12px 0;
+}
+
+#propertyDetails button {
+    background-color: var(--green);
+    color: white;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+
+/* Mobile and tablet */
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    #menuBtn {
+        display: block;
+        background-color: var(--green);
+        color: white;
+        padding: 10px;
+        border-radius: 5px;
+    }
+
+    #navLinks {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+    #navLinks.show {
+        display: flex;
+    }
+
+    .navButton {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .heroText h1 {
+        font-size: 32px;
+    }
+
+    .heroImage {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    #searchForm {
+        grid-template-columns: 1fr;
+    }
+
+    .propertyGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .aboutGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media screen and (max-width: 500px) {
+
+    .propertyGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .searchSection {
+        width: 90%;
+    }
+
+    .hero {
+        padding: 45px 8%;
+    }
+
+    .heroText h1 {
+        font-size: 30px;
+    }
+
+    .mainButton,
+    .greenButton {
+        margin: 5px;
+    }
+
+}
+
+
+/* Focus effect */
+
+input:focus,
+select:focus,
+textarea:focus,
+button:focus,
+a:focus {
+    outline: 2px solid orange;
+    outline-offset: 3px;
+}
